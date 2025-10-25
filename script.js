@@ -1,4 +1,4 @@
-// Raster 
+// Raster jj
 class Raster {
   constructor(r,k) {
     this.aantalRijen = r;
