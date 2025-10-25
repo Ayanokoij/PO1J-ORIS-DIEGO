@@ -43,7 +43,7 @@ class Jos {
     if (keyIsDown(68)) {
       this.x += this.stapGrootte;
       this.frameNummer = 1;
-    }
+    }dd
     if (keyIsDown(87)) {
       this.y -= this.stapGrootte;
       this.frameNummer = 4;
